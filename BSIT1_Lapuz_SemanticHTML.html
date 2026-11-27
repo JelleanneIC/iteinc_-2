@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale = 1.0">
+	<title> My Portfolio </title>
+</head>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    text-align: center;
+    line-height: 2;
+}
+
+header {
+    background-color: #EDEBDD;
+    color: white;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    color: #1B1717;
+}
+
+header h2 {
+    font-size: 20px;
+    font-weight: normal;
+    color: #1B1717;
+}
+
+nav {
+    background-color: #630000 ;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 80%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    scroll-margin-top: 70px;
+}
+
+section h2 {
+    margin-bottom: 15px;
+    border-bottom: 2px solid #555;
+    padding-bottom: 5px;
+}
+
+img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+article {
+    margin-bottom: 25px;
+}
+
+article h3 {
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-position: inside;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+aside {
+    background-color: #e9e9e9;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #555;
+}
+
+blockquote {
+    margin: 15px auto;
+    padding: 10px;
+    background-color: white;
+    border-left: 4px solid #333;
+    font-style: italic;
+    max-width: 600px;
+}
+
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    background-color: #eeeeee;
+    padding: 25px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+label {
+    font-weight: bold;
+    color: #333333;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 100px;
+}
+
+/* Submit Button */
+button {
+    background-color: #333333;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #777777;
+}
+
+
+footer {
+    background-color: #630000;
+    color: white;
+    padding: 25px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+</style>
+<body> 
+
+	<header>
+		<h1> Hello! I am Jelleanne B. Lapuz </h1>
+		<h2> A first year college at CHMSU-Alijis </h2>
+	</header>
+
+	<nav>
+		<ul>
+			<li><a href="#About me">ABOUT ME</a></li>
+			<li><a href="#My Hobbies">MY HOBBIES</a></li>
+			<li><a href="#My Favorites">MY FAVORITES</a></li>
+			<li><a href="#My Goals">MY GOALS</a></li>
+			<li><a href="#Contacts">CONTACTS</a></li>
+		</ul>
+	</nav>
+
+	<main>
+
+		<section id="About me">
+			<h2>ABOUT ME</h2>
+			<img src ="https://i.pinimg.com/736x/5d/d2/85/5dd28576b5af0971341811d2c8954b92.jpg" alt="Jelleanne Lapuz" width="200">
+			<p><strong>Name: </strong>Jelleanne Brillantes Lapuz</p>
+			<p><strong>Nickname:</strong> Jell</p>
+			<p><strong>Age: </strong>18 Years Old </p>
+		<ul>
+			<p><strong>Course: </strong>Bachelor of Science in Information Technology</p> 
+			<p><strong>Year Level: </strong>1st Year</p>
+			<p><strong>Section: </strong>C</p>
+		</ul>
+			<p><strong>Hometown: </strong>Bacolod City</p>
+			<p>A normal girl with a normal life. </p>
+
+		</section>
+
+		<section id="My Hobbies">
+		<h2> MY HOBBIES </h2>
+
+			<article>
+				<h3>Crocheting</h3>
+				<img src="https://i.pinimg.com/736x/5a/a2/c0/5aa2c0af3ede0afbd2cdadbe23528007.jpg" alt="Crocheting" width="200">
+				<p>Turning simple yarn into beautiful and useful handmade items.</p>
+				<p><strong>Why I like it: </strong>I like doing crochet because it helps me relax and express my creativity.</p>
+ 			</article>
+
+ 			<article>
+ 				<h3>Cooking/Baking</h3>
+ 				<img src="https://i.pinimg.com/736x/f5/b6/5a/f5b65a7aa0ff98edbd7d096fb5f27c61.jpg" alt="Cooking" width="200" height="150">
+ 				<p>Trying different recipes.</p>
+ 				<p><strong>Why I like it: </strong> I love preparing delicious food, learning new techniques, and sharing what I make with my family and friends. </p>
+ 			</article>
+
+ 			<article>
+ 				<h3>Nature Trips</h3>
+ 				<img src="https://i.pinimg.com/736x/e6/0d/12/e60d12a6ebea45da2e3b6d27fdd37d9b.jpg" alt="Nature Trips" width="200">
+ 				<p>Fresh air and create memorable experiences.</p>
+ 				<p><strong>Why I like it: </strong>I enjoy going on nature trips because I love exploring beautiful places, appreciating nature, and experiencing new adventures. </p>
+ 			</article>
+
+		</section>
+
+		<section id="My Favorites">
+		<h2>MY FAVORITES</h2>
+
+			<article>
+				<ul>
+					<p><strong>Favorite Food: </strong> Adobo </p>
+					<p><strong>Favorite Movie: </strong> Spiderman</p> 
+					<p><strong>Favorite Artist: </strong> Niki </p>
+					<p><strong>Favorite Game: </strong> Roblox </p>
+					<p><strong>Favorite Color: </strong> Mint Green </p>
+					<p><strong>Favorite Place: </strong> Beach/Mountains </p>
+					<p><strong>Favorite Subject: </strong> Lunch </p>
+				</ul>
+			</article>
+
+		</section>
+
+		<section id="My Goals">
+			<h2>MY GOALS</h2>
+
+			<article>
+				<h3>My Personal Goal:</h3>
+				<p>My goal is to be be financially independent and help my family.</p>				
+				<p>Another one is to keep learning and growing every year.</p>
+			</article>	
+
+		</section>
+
+		<aside>
+			<h3>Fun Facts About Me </h3>
+			<p>1. I may be quiet at first, but once I get comfortable, my playful and talkative side comes out.</p>
+			<p>2. I'm someone who loves learning through experience and turning even small moments into meaningful memories.</p>
+			<blockquote>great things take time; be kind to yourself - Favorite Quote</blockquote>
+		</aside>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+                 <p>Contact us through this form</p>
+        <form action="#" method="post">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name"
+          name="name" required>
+    <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email"
+           name="email" required>
+    <br><br>
+
+        <label for="number">Contact Number:</label>
+        <input type="number" id="number"
+            name="number" required>
+    <br><br>
+    
+        <label for="category">Select Query Type:</label>
+            <select id="category" name="category">
+                <option value="">Choose one</option>
+                <option value="option1">Business</option>
+                <option value="option2">Collaboration</option>
+                <option value="option2">Personal</option>
+        </select>
+    <br><br>
+
+        <label for="message">Message:</label>
+            <textarea id="message"
+                name="message"></textarea>
+    <br><br>
+
+    <button type="submit">Submit</button>
+        </form>
+ </section>
+ </main>
+
+	</main>
+	<footer id="Contacts">
+		<h2> CONTACT INFO</h2>
+		<p><strong>NAME:</strong> Jelleanne B. Lapuz </p>
+		<p><strong>Current Year:</strong> 2026</p>
+		<p><strong>EMAIL:</strong> jelleanne.brillantes.lapuz@gmail.com</p>
+		<p>Thanks for checking me out!</p>
+	</footer>
+
+</body>
+
+</html>
